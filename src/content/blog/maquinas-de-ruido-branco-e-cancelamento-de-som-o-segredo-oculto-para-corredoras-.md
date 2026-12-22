@@ -2,7 +2,7 @@
 title: "Máquinas de Ruído Branco e Cancelamento de Som: O Segredo Oculto para Corredoras Dormirem Melhor após o Treino"
 description: "Descubra como máquinas de ruído branco e cancelamento de som podem melhorar a qualidade do seu sono após os treinos matinais. Neste artigo, vamos explorar as opções disponíveis no mercado para corredoras que buscam um sono mais restaurador."
 pubDate: "2026-12-22"
-heroImage: "/images/maquinas-de-ruido-branco-e-cancelamento-de-som-o-segredo-oculto-para-corredoras-.jpg"
+heroImage: "https://images.pexels.com/photos/7220817/pexels-photo-7220817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "sono melhor qualidade"
   - "cancelamento som"
