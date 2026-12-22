@@ -2,7 +2,7 @@
 title: "Iniciante em Máquinas de Ruído Branco e Cancelamento de Som? Comece por Este Roteiro Simples"
 description: "Descubra o guia definitivo para iniciantes em máquinas de ruído branco e cancelamento de som. Saiba como escolher a melhor opção para seu estilo de vida."
 pubDate: "2026-12-22"
-heroImage: "/images/iniciante-em-maquinas-de-ruido-branco-e-cancelamento-de-som-comece-por-este-rote.jpg"
+heroImage: "https://images.pexels.com/photos/14401717/pexels-photo-14401717.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ruído branco"
   - "cancelamento de som"
