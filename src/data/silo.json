@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "name": "Tipos de Máquinas de Ruído",
+      "slug": "tipos-de-maquinas-de-ruido",
+      "description": "Descubra as diferentes categorias de dispositivos sonoros, desde geradores acústicos até aparelhos digitais portáteis para o seu ambiente.",
+      "subcategories": [
+        {
+          "name": "Ruído Branco, Rosa e Marrom",
+          "slug": "ruido-branco-rosa-e-marrom",
+          "description": "Entenda as diferenças entre as frequências sonoras e qual espectro acústico funciona melhor para o seu cérebro.",
+          "articles": [
+            {
+              "title": "Máquinas de Ruído Branco e Cancelamento de Som: O Guia Definitivo para o Sono Perfeito em 2026",
+              "slug": "guia-completo"
+            }
+          ]
+        },
+        {
+          "name": "Dispositivos Digitais vs. Mecânicos",
+          "slug": "dispositivos-digitais-vs-mecanicos",
+          "description": "Compare ventiladores acústicos tradicionais com geradores de som eletrônicos de alta tecnologia.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Saúde e Qualidade do Sono",
+      "slug": "saude-e-qualidade-do-sono",
+      "description": "Como a terapia sonora e o isolamento acústico transformam seus ciclos de descanso e combatem a insônia crônica.",
+      "subcategories": [
+        {
+          "name": "Bebês e Recém-Nascidos",
+          "slug": "bebes-e-recem-nascidos",
+          "description": "Técnicas seguras de mascaramento de som para acalmar o bebê e melhorar o sono infantil.",
+          "articles": []
+        },
+        {
+          "name": "Produtividade e Foco",
+          "slug": "produtividade-e-foco",
+          "description": "Utilize o cancelamento de som para eliminar distrações no home office e aumentar a concentração.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Guia de Compras e Reviews",
+      "slug": "guia-de-compras-e-reviews",
+      "description": "Análises imparciais e comparativos dos melhores modelos de máquinas de ruído branco disponíveis no mercado.",
+      "subcategories": [
+        {
+          "name": "Melhores Aparelhos de 2026",
+          "slug": "melhores-aparelhos-de-2026",
+          "description": "Lista atualizada com os dispositivos mais bem avaliados em custo-benefício, portabilidade e potência sonora.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
