@@ -1,57 +1,45 @@
 {
   "categories": [
     {
-      "name": "Tipos de Máquinas de Ruído",
-      "slug": "tipos-de-maquinas-de-ruido",
-      "description": "Descubra as diferentes categorias de dispositivos sonoros, desde geradores acústicos até aparelhos digitais portáteis para o seu ambiente.",
+      "name": "Tipos e Tecnologias de Ruído",
+      "slug": "tipos-e-tecnologias-de-ruido",
+      "description": "Entenda as diferenças científicas entre ruído branco, rosa e marrom e escolha a frequência ideal para o seu descanso.",
       "subcategories": [
         {
-          "name": "Ruído Branco, Rosa e Marrom",
-          "slug": "ruido-branco-rosa-e-marrom",
-          "description": "Entenda as diferenças entre as frequências sonoras e qual espectro acústico funciona melhor para o seu cérebro.",
+          "name": "Ruído Branco vs. Outras Cores",
+          "slug": "ruido-branco-vs-outras-cores",
+          "description": "Comparativo completo entre os espectros sonoros e seus impactos na concentração e no relaxamento.",
           "articles": [
             {
               "title": "Máquinas de Ruído Branco e Cancelamento de Som: O Guia Definitivo para o Sono Perfeito em 2026",
               "slug": "guia-completo"
             }
           ]
-        },
-        {
-          "name": "Dispositivos Digitais vs. Mecânicos",
-          "slug": "dispositivos-digitais-vs-mecanicos",
-          "description": "Compare ventiladores acústicos tradicionais com geradores de som eletrônicos de alta tecnologia.",
-          "articles": []
         }
       ]
     },
     {
       "name": "Saúde e Qualidade do Sono",
       "slug": "saude-e-qualidade-do-sono",
-      "description": "Como a terapia sonora e o isolamento acústico transformam seus ciclos de descanso e combatem a insônia crônica.",
+      "description": "Descubra como a terapia sonora melhora os ciclos do sono, combate a insônia e ajuda bebês e adultos.",
       "subcategories": [
         {
-          "name": "Bebês e Recém-Nascidos",
-          "slug": "bebes-e-recem-nascidos",
-          "description": "Técnicas seguras de mascaramento de som para acalmar o bebê e melhorar o sono infantil.",
-          "articles": []
-        },
-        {
-          "name": "Produtividade e Foco",
-          "slug": "produtividade-e-foco",
-          "description": "Utilize o cancelamento de som para eliminar distrações no home office e aumentar a concentração.",
+          "name": "Sono Infantil e Bebês",
+          "slug": "sono-infantil-e-bebes",
+          "description": "Como usar geradores de som para acalmar recém-nascidos e estabelecer rotinas de sono saudáveis.",
           "articles": []
         }
       ]
     },
     {
-      "name": "Guia de Compras e Reviews",
-      "slug": "guia-de-compras-e-reviews",
-      "description": "Análises imparciais e comparativos dos melhores modelos de máquinas de ruído branco disponíveis no mercado.",
+      "name": "Dispositivos e Equipamentos",
+      "slug": "dispositivos-e-equipamentos",
+      "description": "Análises, comparativos e guias de compra das melhores máquinas de ruído branco, apps e fones de ouvido.",
       "subcategories": [
         {
-          "name": "Melhores Aparelhos de 2026",
-          "slug": "melhores-aparelhos-de-2026",
-          "description": "Lista atualizada com os dispositivos mais bem avaliados em custo-benefício, portabilidade e potência sonora.",
+          "name": "Máquinas Físicas e Portáteis",
+          "slug": "maquinas-fisicas-e-portateis",
+          "description": "Avaliações dos melhores aparelhos dedicados para viagens e uso doméstico.",
           "articles": []
         }
       ]
